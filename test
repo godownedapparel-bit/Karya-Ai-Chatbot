@@ -1,0 +1,7 @@
+import turtle
+
+t = turtle.Turtle()
+t.color("blue")
+for i in range(5):
+    t.foreward(100)
+    t.right(144)
